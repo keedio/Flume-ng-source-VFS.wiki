@@ -2,4 +2,4 @@
 ## 1. Notes about implemented solution.
 ## 2. RoadMap.
 ## 3. Changelog.
-## 4. Features.
+## 4. [Features](https://github.com/keedio/Flume-ng-source-VFS/wiki/FEATURES)
