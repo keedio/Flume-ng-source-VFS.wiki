@@ -5,3 +5,4 @@
 ### [Features](https://github.com/keedio/Flume-ng-source-VFS/wiki/FEATURES)
 ### [Configurable](https://github.com/keedio/Flume-ng-source-VFS/wiki/CONFIG)
 ### [Dependencies](https://github.com/keedio/Flume-ng-source-VFS/wiki/DEPENDENCIES)
+### [Best Practices](https://github.com/keedio/Flume-ng-source-VFS/wiki/BEST-PRACTICES)
