@@ -3,4 +3,4 @@
 ## 2. RoadMap.
 ## 3. Changelog.
 ## 4. [Features](https://github.com/keedio/Flume-ng-source-VFS/wiki/FEATURES)
-## 5. [Configurable]https://github.com/keedio/Flume-ng-source-VFS/wiki/CONFIG)
+## 5. [Configurable](https://github.com/keedio/Flume-ng-source-VFS/wiki/CONFIG)
