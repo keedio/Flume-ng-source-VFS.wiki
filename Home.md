@@ -7,3 +7,4 @@
 ### [Dependencies](https://github.com/keedio/Flume-ng-source-VFS/wiki/DEPENDENCIES)
 ### [Best Practices](https://github.com/keedio/Flume-ng-source-VFS/wiki/BEST-PRACTICES)
 ### [Improvements](https://github.com/keedio/Flume-ng-source-VFS/wiki/IMPROVEMENTS)
+### [Metrics Analysis](https://github.com/keedio/Flume-ng-source-VFS/wiki/METRICS-ANALYSIS)
