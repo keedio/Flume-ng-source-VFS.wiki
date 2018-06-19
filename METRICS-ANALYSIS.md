@@ -1,4 +1,4 @@
-### [Assembly of test type:FILES ARE BEING WRITTEN WHILE SOURCE IS PROCESSING. ](https://github.com/keedio/Flume-ng-source-VFS/wiki/NOTES)
+### [Assembly of test type:FILES ARE BEING WRITTEN WHILE SOURCE IS PROCESSING. ](https://github.com/keedio/Flume-ng-source-VFS/wiki/METRICS/model1)
 
 FILES ARE BEING WRITTEN WHILE SOURCE IS PROCESSING.
 
